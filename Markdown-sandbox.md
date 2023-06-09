@@ -1,10 +1,5 @@
 Welcome to the national_innovation_ecosystems_toolkit wiki!
 
----
-title: How to use the toolkit
-parent: Home
----
-
 ## How to use this toolkit
 
 ### Architecture
